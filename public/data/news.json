@@ -1,144 +1,324 @@
 {
-  "lastUpdated": "2026-12-14T05:58:54.505Z",
+  "lastUpdated": "2026-12-15T12:19:30.200Z",
   "trending": [
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Valentino Pre-Fall 2027",
-      "description": "",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/valentino",
-      "source": "Vogue",
-      "publishedAt": "Mon, 14 Dec 2026 05:53:05 +0000",
-      "image": "https://assets.vogue.com/photos/6b1c181e3b2772c237e18478/master/pass/00001-valentino-pre-fall-2027-credit-brand.jpg",
-      "tag": "runway"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Fashion Rental Is Having a Revival. Who’s Winning?",
-      "description": "Once considered an afterthought, fashion rental platforms are becoming destinations for discovery, experimentation and self-expression. Brands and consumers are taking note.",
-      "link": "https://www.vogue.com/article/fashion-rental-is-having-a-revival-whos-winning",
-      "source": "Vogue",
-      "publishedAt": "Mon, 14 Dec 2026 05:30:00 +0000",
-      "image": "https://assets.vogue.com/photos/6b1be742d98d957273653545/master/pass/12-14-26-RENTAL-vogue-business-story.png",
-      "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "From Effort Signaling to Micro-Dramas: The Year in Marketing 2026",
-      "description": "From the rise of micro-dramas and gaming to phone-free experiences and a renewed appetite for exclusivity, fashion brands spent 2026 rethinking how they capture attention.",
-      "link": "https://www.vogue.com/article/from-effort-signaling-to-micro-dramas-the-year-in-marketing-2026",
-      "source": "Vogue",
-      "publishedAt": "Mon, 14 Dec 2026 05:30:00 +0000",
-      "image": "https://assets.vogue.com/photos/6b1bf19e098d8b897f6358fd/master/pass/12-14-26-MARKETING-CAMPAIGNS-vogue-business-story.jpg",
-      "tag": null
+      "id": "aHR0cHM6Ly93d2Qu",
+      "title": "Vince Holding Reports Q3 Gains, Integrates OVO operations",
+      "description": "The company is seeking to build up its operating platform with additional brands.",
+      "link": "https://wwd.com/business-news/retail/vince-holding-q3-gains-ovo-1239498115/",
+      "source": "WWD",
+      "publishedAt": "Tue, 15 Dec 2026 12:15:00 +0000",
+      "image": "https://wwd.com/wp-content/uploads/2026/12/vince-feature-image.jpg?w=1000&#038;h=563&#038;crop=1",
+      "tag": "industry"
     },
     {
       "id": "aHR0cHM6Ly9oeXBl",
-      "title": "Watch the Explosive Announcement Trailer for FromSoftware’s ‘Armored Core Prisoner’s Vigil’",
-      "description": "Summary\nFromSoftware reveals Armored Core: Prisoner's Vigil for PS5, Xbox Series and PC in 2027.Players become prison-unit pilots in a walled nation's civil war over an artificial sun.The Remote Wingmate System adds co-op and cross-play.\nFromSoftware and Bandai Namco Entertainmen",
-      "link": "https://hypebeast.com/2026/12/fromsoftware-armored-core-prisoners-vigil-game-trailer-2027-release-info",
-      "source": "Hypebeast",
-      "publishedAt": "Mon, 14 Dec 2026 05:24:50 +0000",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Ffromsoftware-armored-core-prisoners-vigil-game-trailer-2027-release-info.jpg?w=800&cbr=1&q=90&fit=max",
+      "title": "DU CIEL Takes Its Sultry Swimwear to Japan",
+      "description": "Much more than just a swimwear label, DU CIEL is rethinking what beachwear can look like, bringing a distinctly urban sensibility to pieces designed to move beyond the shoreline. The French brand first caught attention with its Cabris swimsuit, which went viral last year thanks t",
+      "link": "https://hypebae.com/2026/12/du-ciel-swimwear-bikini-underwear-campaign-joe-lai-japan-where-to-buy",
+      "source": "Hypebae",
+      "publishedAt": "Tue, 15 Dec 2026 12:03:40 +0000",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2026%2F12%2F15%2FSingle-Image-1132.jpg?w=800&cbr=1&q=90&fit=max",
       "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly93d2Qu",
-      "title": "Tariff Turmoil Persisted Throughout 2026",
-      "description": "Tariff chaos continued throughout the year in the form of new duties, refund drama and legal challenges to executive authority.",
-      "link": "https://wwd.com/sourcing-journal/trade/tariff-turmoil-2026-trump-china-canada-india-duties-trade-government-1239491093/",
-      "source": "WWD",
-      "publishedAt": "Mon, 14 Dec 2026 05:05:00 +0000",
-      "image": "https://wwd.com/wp-content/uploads/2026/12/washingtondc.jpg?w=1000&#038;h=563&#038;crop=1",
-      "tag": "industry"
-    },
-    {
-      "id": "aHR0cHM6Ly93d2Qu",
-      "title": "Short Takes: Perry Partners With DoorDash, Madhappy Puts Down Roots in Aspen and More",
-      "description": "Quick hits from the menswear world.",
-      "link": "https://wwd.com/menswear-news/mens-retail-business/perry-ellis-doordash-madhappy-thomas-pink-carl-friedrik-1239491952/",
-      "source": "WWD",
-      "publishedAt": "Mon, 14 Dec 2026 05:01:00 +0000",
-      "image": "https://wwd.com/wp-content/uploads/2026/12/The-Madhappy-store-in-Aspen.jpg?w=1000&#038;h=563&#038;crop=1",
-      "tag": "industry"
-    },
-    {
-      "id": "aHR0cHM6Ly93d2Qu",
-      "title": "Progress Made and Challenges Ahead for the Exemplar Luxury Group",
-      "description": "CEO Geoffroy van Raemdonck says ELG is in \"stable\" condition and looks to build more momentum in the year ahead.",
-      "link": "https://wwd.com/business-news/retail/exemplar-luxury-group-progress-challenges-ceo-interview-1239491374/",
-      "source": "WWD",
-      "publishedAt": "Mon, 14 Dec 2026 05:01:00 +0000",
-      "image": "https://wwd.com/wp-content/uploads/2026/03/Saks-Fifth-Avenue-New-York-Flagship.jpg?crop=0px%2C242px%2C4500px%2C2518px&#038;resize=1000%2C563",
-      "tag": "industry"
-    },
-    {
-      "id": "aHR0cHM6Ly93d2Qu",
-      "title": "Fendi CEO Ramon Ros on Crafting a Cultural Legacy",
-      "description": "The executive touted the brand’s creative evolution led by Maria Grazia Chiuri and outlined the steps taken so far and future projects.",
-      "link": "https://wwd.com/business-news/business-features/fendi-ceo-ramon-ros-maria-grazia-chiuri-cultural-legacy-1239491601/",
-      "source": "WWD",
-      "publishedAt": "Mon, 14 Dec 2026 05:01:00 +0000",
-      "image": "https://wwd.com/wp-content/uploads/2026/12/01_Ramon-Ros_Portrait_02.jpg?crop=0px%2C464px%2C5464px%2C3056px&#038;resize=1000%2C563",
-      "tag": "industry"
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
-      "title": "It Girls Would Like These Chic Picks From Reformation's Surprise Sale",
-      "description": "These are so hard to resist.",
-      "link": "https://www.whowhatwear.com/fashion/shopping/reformation-sale-december-2026",
+      "title": "So You Put Off Holiday Shopping—These Last-Minute Beauty Gifts Will Arrive by December 25",
+      "description": "From luxury treasures to TikTok-viral bundles.",
+      "link": "https://www.whowhatwear.com/beauty/last-minute-holiday-beauty-gifts",
       "source": "Who What Wear",
-      "publishedAt": "Mon, 14 Dec 2026 04:41:33 +0000",
-      "image": "https://cdn.mos.cms.futurecdn.net/X2ZJCV5evHahbchRrdLurV-1920-80.jpg",
+      "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "image": "https://cdn.mos.cms.futurecdn.net/Squ7b3ikcoKjP5AjAHkzLe-1920-80.png",
       "tag": null
     },
     {
-      "id": "aHR0cHM6Ly9mdWNr",
-      "title": "Winter Skin: A Seasonal Guide to Male Aesthetics with NB Clinic",
-      "description": "A conversation with Dr. Luísa Zagalo of NB Clinic about men’s aesthetic treatments, winter skincare, regenerative medicine and the growing interest in natural-looking results.\nThe post Winter Skin: A Seasonal Guide to Male Aesthetics with NB Clinic appeared first on Fucking Young",
-      "link": "https://fuckingyoung.es/winter-skin-a-seasonal-guide-to-male-aesthetics-with-nb-clinic/",
-      "source": "Fucking Young",
-      "publishedAt": "Sun, 13 Dec 2026 23:01:26 +0000",
-      "image": "https://fuckingyoung.es/wp-content/uploads/2026/12/1-1.jpg",
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Derms Say This Bodywash Is the Secret to Firmer, Brighter, Baby-Soft Skin (It Starts at Just $16)",
+      "description": "It deserves a spot in your shower.",
+      "link": "https://www.whowhatwear.com/beauty/skin/best-glycolic-acid-body-wash",
+      "source": "Who What Wear",
+      "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "image": "https://cdn.mos.cms.futurecdn.net/rfcZm8tgvt3PDTtXFvbBHa-1920-80.jpg",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Jun Takahashi: ‘Failure is more important than success’",
+      "description": "“Pain is inevitable. Suffering is optional.” It’s a sentiment Haruki Murakami explores in his 2007 memoir, What I Talk About When I Talk About Running: “Say you’re running and you think, ‘Man, this hurts, I can’t take it anymore.’ The ‘hurt’ part is an unavoidable reality, but wh",
+      "link": "https://www.dazeddigital.com/fashion/article/71529/1/jun-takahashi-failure-is-more-important-than-success-nike-gyakusou-undercover?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=jun-takahashi-failure-is-more-important-than-success",
+      "source": "Dazed",
+      "publishedAt": "2026-12-15T11:50:00.000Z",
+      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461504.jpg",
       "tag": "editorial"
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
-      "title": "How To Do The \"Olsen Tuck,\" As Seen On Celebrities",
-      "description": "Named after Mary-Kate and Ashley Olsen, this beauty look and styling trick is loved by celebrities across the globe.",
-      "link": "https://www.vogue.com/slideshow/celebrities-doing-the-the-olsen-tuck",
-      "source": "Vogue",
-      "publishedAt": "Sun, 13 Dec 2026 22:30:00 +0000",
-      "image": "https://assets.vogue.com/photos/6b1b0b05d8715ce65bc3ab2a/master/pass/Margaux.jpg",
-      "tag": null
+      "title": "What will selfies look like in 2027?",
+      "description": "When Robert Cornelius set up his clunky, homemade box camera and snapped the first-ever photographic self-portrait in 1839, could he have foreseen the cultural phenomenon he was setting in motion? Almost 200 years later, the act has mutated from a technological experiment to a da",
+      "link": "https://www.dazeddigital.com/beauty/article/71482/1/what-will-selfies-look-like-in-2027-ai-social-media?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=what-will-selfies-look-like-in-2027",
+      "source": "Dazed",
+      "publishedAt": "2026-12-15T11:44:00.000Z",
+      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461514.jpeg",
+      "tag": "editorial"
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
-      "title": "The 5 Winter 2027 Shoe Trends That Fashion People Are Gravitating Towards at This Very Moment",
-      "description": "Chic and comfortable? Yes, please.",
-      "link": "https://www.whowhatwear.com/fashion/trends/winter-2027-shoe-trends",
+      "title": "Jennifer Lopez Just Wore Bootcut Jeans With the Shoes They Always Look Chic With",
+      "description": "Always elevated.",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/bootcut-jeans-burgundy-heels-jennifer-lopez-2026",
       "source": "Who What Wear",
-      "publishedAt": "Sun, 13 Dec 2026 22:00:00 +0000",
-      "image": "https://cdn.mos.cms.futurecdn.net/sEp6CQrispu36PLptmy7XV-1920-80.jpg",
+      "publishedAt": "Tue, 15 Dec 2026 11:36:53 +0000",
+      "image": "https://cdn.mos.cms.futurecdn.net/D34jHaJsXHvjaD4G4cT5o4-1920-80.jpg",
       "tag": null
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
-      "title": "adidas’ Dainty Ballet Flats Got Promoted to Prima Ballerina",
-      "description": "The adidas Stan Smith Ballerina is an updated strapless ballet flat with gathered details & sportier touches.",
-      "link": "https://www.highsnobiety.com/p/adidas-stan-smith-ballerina/",
+      "title": "Leica Made Photography Small Enough to Chase the Moment",
+      "description": "German camera manufacturer Leica has been innovating photography since 1914. Learn more about their legacy.",
+      "link": "https://www.highsnobiety.com/p/leica-made-photography-small-enough-to-chase-the-moment/",
       "source": "Highsnobiety",
-      "publishedAt": "Sun, 13 Dec 2026 21:08:34 GMT",
-      "image": "https://www.highsnobiety.com/static-assets/dato/1797178669-adidas-stan-smith-ballerina-0.jpg",
+      "publishedAt": "Tue, 15 Dec 2026 11:20:36 GMT",
+      "image": "https://www.highsnobiety.com/static-assets/dato/1795768189-4096-2726-max.jpg",
       "tag": null
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
-      "title": "Who What Wear Editors Told Me Their 20 Best Fashion Finds This Month",
-      "description": "Their winter picks ahead.",
-      "link": "https://www.whowhatwear.com/fashion/shopping/best-editor-fashion-items-december-2026",
-      "source": "Who What Wear",
-      "publishedAt": "Sun, 13 Dec 2026 21:00:00 +0000",
-      "image": "https://cdn.mos.cms.futurecdn.net/GC977hyfBZTstfVwodjC7i-1920-80.jpg",
+      "title": "The Best Eyeshadow for Older Women, According to Celebrity Makeup Artists",
+      "description": "Makeup artists say the best eyeshadow for mature skin is one that’s creamy and made with hydrating ingredients for a crease-free look. Shop their top picks.",
+      "link": "https://www.vogue.com/article/eyeshadow-for-older-women",
+      "source": "Vogue",
+      "publishedAt": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "image": "https://assets.vogue.com/photos/6b20326ed947cb1650a3ba91/master/pass/MERIT25-SoloShadowSheen-Sartorial-Sylke_1f1fc892-f0d7-48f6-bc39-2b550c1290c0.jpg",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The 20 Best Wedding Guest Bags to Carry All Your Essentials",
+      "description": "From sleek shoulder bags to beaded pouches, these wedding guest bags have you covered for all future events.",
+      "link": "https://www.vogue.com/article/best-wedding-guest-bags",
+      "source": "Vogue",
+      "publishedAt": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "image": "https://assets.vogue.com/photos/6af21caa42677ec3fa190d1b/master/pass/lily-eric_030.jpg",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The 12 Best Island Vacations to Book for Your Winter Getaway",
+      "description": "From the Caribbean to Southeast Asia, here are some of the best islands vacations to book and escape the cold this winter.",
+      "link": "https://www.vogue.com/slideshow/best-island-vacation-spots",
+      "source": "Vogue",
+      "publishedAt": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "image": "https://assets.vogue.com/photos/6945999c981a302c019bf8f1/master/pass/DJI_0201.JPG",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The Best Clutches for Holiday Parties, Everyday Dressing, and Beyond",
+      "description": "From everyday carryalls and bedazzled minaudières to timeless satin and velvet envelope bags, discover Vogue’s edit of the best clutches to complete your look.",
+      "link": "https://www.vogue.com/article/best-clutch-bags",
+      "source": "Vogue",
+      "publishedAt": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "image": "https://assets.vogue.com/photos/6aff4996dd694fd01ed8db82/master/pass/2305646586",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Photos from the illegal, adrenaline-fuelled world of Southern street racing",
+      "description": "State of Youth is an open-call US editorial series that gives gen Z writers and photographers across the country a chance at their first editorial byline.\n\r\nKade Walton, a 21-year-old photographer from Atlanta, has been shooting the South’s underground street racing scene since 2",
+      "link": "https://www.dazeddigital.com/art-photography/article/71534/1/photos-from-the-underground-world-of-southern-street-racing-atlanta-car-culture?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=photos-from-the-illegal-adrenaline-fuelled-world-of-southern-street-racing",
+      "source": "Dazed",
+      "publishedAt": "2026-12-15T10:53:00.000Z",
+      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461595.jpg",
+      "tag": "editorial"
+    },
+    {
+      "id": "aHR0cHM6Ly9oeXBl",
+      "title": "Bottega Veneta Reimagines Signature Motifs for FW26 Eyewear",
+      "description": "Summary\nBottega Veneta unveils its Fall-Winter 2026 sun and optical eyewear lineup.Signature Sardine and Ribbon motifs return across curved organic acetate frames.Slim metal pilots with snap-out ribbon details complete the collection.\nBottega Veneta has unveiled its Fall/Winter 2",
+      "link": "https://hypebeast.com/2026/12/bottega-veneta-reimagines-signature-motifs-for-fw26-eyewear",
+      "source": "Hypebeast",
+      "publishedAt": "Tue, 15 Dec 2026 09:09:22 +0000",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fbottega-veneta-fw26-eyewear-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "tag": "runway"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The Gucci Guide to Being Everyone's Favorite Gift-Giver",
+      "description": "From statement heels and standout bags to accessories worth unwrapping, these Gucci gifts are guaranteed to make you everyone's favorite this Christmas.",
+      "link": "https://www.highsnobiety.com/p/gucci-christmas-gift-guide/",
+      "source": "Highsnobiety",
+      "publishedAt": "Tue, 15 Dec 2026 08:09:00 GMT",
+      "image": "https://www.highsnobiety.com/static-assets/dato/1796633719-multi-gift26-model-batch2_shot13-gigliohbgs23_1200x800.jpg",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly9mdWNr",
+      "title": "Ami Paris welcomes the Year of the Goat with Zhou Yiran",
+      "description": "AMI Paris celebrates Chinese New Year and the Year of the Fire Goat with a collection of pastoral knitwear, fleece and logo caps, shot by Hailun Man and starring Zhou Yiran.\nThe post Ami Paris welcomes the Year of the Goat with Zhou Yiran appeared first on Fucking Young!.",
+      "link": "https://fuckingyoung.es/ami-paris-welcomes-the-year-of-the-goat-with-zhou-yiran/",
+      "source": "Fucking Young",
+      "publishedAt": "Tue, 15 Dec 2026 07:50:14 +0000",
+      "image": "https://fuckingyoung.es/wp-content/uploads/2026/12/Ami-_CNY_1.jpg",
+      "tag": "editorial"
+    },
+    {
+      "id": "aHR0cHM6Ly93d2Qu",
+      "title": "EXCLUSIVE: Miu Miu Partners With LACMA on Yearlong Film Initiative",
+      "description": "The Los Angeles County Museum of Art has unveiled the inaugural film programming for its new Steve Tisch Theater, set to begin in January.",
+      "link": "https://wwd.com/fashion-news/fashion-scoops/miu-miu-lacma-film-partnership-steve-tisch-theater-1239497981/",
+      "source": "WWD",
+      "publishedAt": "Tue, 15 Dec 2026 06:00:00 +0000",
+      "image": "https://wwd.com/wp-content/uploads/2026/12/B0006569.jpg?w=1000&#038;h=563&#038;crop=1",
+      "tag": "industry"
+    },
+    {
+      "id": "aHR0cHM6Ly93d2Qu",
+      "title": "EXCLUSIVE: Pucci Picks Naples, Italy, for Next Fashion Show",
+      "description": "The runway display is scheduled for April 23, and the collection is titled “Partenope\" after the siren in Greek mythology.",
+      "link": "https://wwd.com/fashion-news/fashion-scoops/pucci-next-fashion-show-location-2027-naples-1239477893/",
+      "source": "WWD",
+      "publishedAt": "Tue, 15 Dec 2026 06:00:00 +0000",
+      "image": "https://wwd.com/wp-content/uploads/2026/12/emilio-pucci-sketch-parthenope-1500.jpg?crop=0px%2C0px%2C1500px%2C839px&#038;resize=1000%2C563",
+      "tag": "runway"
+    },
+    {
+      "id": "aHR0cHM6Ly93d2Qu",
+      "title": "EXCLUSIVE: Rains Returning to Copenhagen Fashion Week",
+      "description": "The Danish brand plans to showcase a host of categories beyond waterproof outerwear and tease a collaboration.",
+      "link": "https://wwd.com/fashion-news/fashion-scoops/rains-copenhagen-fashion-week-1239496611/",
+      "source": "WWD",
+      "publishedAt": "Tue, 15 Dec 2026 06:00:00 +0000",
+      "image": "https://wwd.com/wp-content/uploads/2026/12/260922_RAINS_CHRISTMAS_26_SHOT_06_0921_final.jpg?crop=0px%2C215px%2C2000px%2C1119px&#038;resize=1000%2C563",
+      "tag": "collab"
+    },
+    {
+      "id": "aHR0cHM6Ly9wdXR0",
+      "title": "Get That Last Minute Holiday Shopping Done!",
+      "description": "Hey all, it’s your Shopkeeper Brynna here. I’ll keep it brief – it’s officially the last minute for holiday shopping!...\nThe post Get That Last Minute Holiday Shopping Done! appeared first on Put This On.",
+      "link": "https://putthison.com/get-that-last-minute-holiday-shopping-done/",
+      "source": "Put This On",
+      "publishedAt": "Tue, 15 Dec 2026 00:21:22 +0000",
+      "image": "https://putthison.com/wp-content/uploads/2026/12/20261214_144647.jpg",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly9mdWNr",
+      "title": "Louis Vuitton Introduces LV LVTITUDE, Pharrell Williams’ SS27 Men’s Collection",
+      "description": "Pharrell Williams introduces LV LVTITUDE, Louis Vuitton's SS27 men's collection, combining relaxed tailoring, technical fabrics and functional accessories.\nThe post Louis Vuitton Introduces LV LVTITUDE, Pharrell Williams’ SS27 Men’s Collection appeared first on Fucking Young!.",
+      "link": "https://fuckingyoung.es/louis-vuitton-introduces-lv-lvtitude-pharrell-williams-ss27-mens-collection/",
+      "source": "Fucking Young",
+      "publishedAt": "Tue, 15 Dec 2026 00:10:25 +0000",
+      "image": "https://fuckingyoung.es/wp-content/uploads/2026/12/LOUIS-VUITTON-MEN8217S-LVTITUDE-SPRING-SUMMER-LOOK-2-3.jpg",
+      "tag": "editorial"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "13 Best Men's Toiletry Bags of 2026: Toss That Flimsy Ziploc",
+      "description": "For stylish, organized travelers, that flimsy Ziploc won't cut it.",
+      "link": "https://www.gq.com/story/best-mens-toiletry-bags",
+      "source": "GQ",
+      "publishedAt": "Mon, 14 Dec 2026 23:05:06 +0000",
+      "image": "https://media.gq.com/photos/689e08e77027d42fd4e129a6/master/pass/DoppKitLede.png",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "16 Best Joggers for Men 2026: For Gym and Recovery Days",
+      "description": "Comfort guaranteed, whether you're sweating or recovering.",
+      "link": "https://www.gq.com/story/best-joggers-for-men",
+      "source": "GQ",
+      "publishedAt": "Mon, 14 Dec 2026 21:11:27 +0000",
+      "image": "https://media.gq.com/photos/69b96959659a311b1c2a3573/master/pass/GQR_Joggers-Lede.jpg",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "All the Surprising Longevity Lessons I Learned from My 102-Year-Old Grandpa",
+      "description": "I asked my grandfather for advice on how to live as long as he has. He didn’t want to give me any, but I managed to get some anyway.",
+      "link": "https://www.gq.com/story/longevity-lessons-from-102-year-old",
+      "source": "GQ",
+      "publishedAt": "Mon, 14 Dec 2026 20:36:20 +0000",
+      "image": "https://media.gq.com/photos/6b130f88aab6acae992c52b9/master/pass/6_102%20Longevity%20Secrets.jpg",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly9oeXBl",
+      "title": "JT Teases UGG's Newest Boot Silhouette: the Rebelina",
+      "description": "UGG wants you to go all out next year, and JT just gave us all a sneak peek at what's to come from our favorite footwear brand in 2027. Spotted out and about in New York, the rapper offered a first look at UGG's newest silhouette: the Rebelina Knee High Boot. By taking its herita",
+      "link": "https://hypebae.com/2026/12/ugg-rebelina-knee-high-boot-sneak-peek-jt-new-york-release-date-info",
+      "source": "Hypebae",
+      "publishedAt": "Mon, 14 Dec 2026 20:29:49 +0000",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2026%2F12%2F14%2Fugg-rebelina-knee-high-boot-sneak-peek-jt-new-york-release-date-info-ft.jpg?w=800&cbr=1&q=90&fit=max",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The Finnish President Suit-Mogged the Rest of the G20",
+      "description": "Plus: Ties are back, tunics are in, and more style notes from the summit of world leaders.",
+      "link": "https://www.gq.com/story/g20-style-president-alexander-stubb-suits-12-14-2026",
+      "source": "GQ",
+      "publishedAt": "Mon, 14 Dec 2026 20:12:20 +0000",
+      "image": "https://media.gq.com/photos/6b204b9421e78c7448671b74/master/pass/finnish-fit.jpg",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AnOther Loves: Gabrielle Chanel’s Lucky Number Five in Diamond",
+      "description": "Created 100 years after the No 5 eau de parfum, this one of a kind necklace belonging to the house’s Patrimoine collection is a brilliant-cut mirroring of Mme Chanel’s fragrance, lucky number and singular vision in stone",
+      "link": "https://www.anothermag.com/fashion-beauty/17687/another-loves-gabrielle-chanel-lucky-number-five-necklace-diamond",
+      "source": "AnOther",
+      "publishedAt": "Mon, 14 Dec 2026 17:56:00 Z",
+      "image": "https://images-prod.anothermag.com/825/0-283-825-550/azure/another-prod/480/0/480885.png",
+      "tag": "editorial"
+    },
+    {
+      "id": "LzIwMjYvMTIvMTQv",
+      "title": "The books worth packing with you this holiday season",
+      "description": "Whether you’re escaping to sunnier shores, retreating to your childhood bedroom or simply clocking off until further notice, consider this your literary itinerary for the festive season. We say it every December, yet somehow still sound surprised that another year has flown by. S",
+      "link": "/2026/12/14/books-worth-packing-holidays/",
+      "source": "Wonderland",
+      "publishedAt": "Mon, 14 Dec 2026 16:49:42 +0000",
+      "image": null,
+      "tag": "editorial"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "An Extraordinary Year in the Life of Daniel del Valle",
+      "description": "Thirteen months after AnOther exclusively unveiled his inaugural collection, Thevxlley’s Daniel del Valle reunites with photographer Kito Muñoz to capture the full scope of The Narcissist",
+      "link": "https://www.anothermag.com/fashion-beauty/17691/daniel-del-valle-thevxlley-the-narcissist-kito-munoz-interview-2026",
+      "source": "AnOther",
+      "publishedAt": "Mon, 14 Dec 2026 16:32:00 Z",
+      "image": "https://images-prod.anothermag.com/2002/195-488-2002-1335/azure/another-prod/480/0/480908.jpg",
+      "tag": "editorial"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "“People See This Film As a Gift”: The Making of Once Upon a Time in Harlem",
+      "description": "Filmed in 1972 and brought to fruition more than 50 years later, Once Upon a Time in Harlem is an extraordinary document of Black intellectual and artistic life",
+      "link": "https://www.anothermag.com/design-living/17688/once-upon-a-time-in-harlem-david-greaves-interview",
+      "source": "AnOther",
+      "publishedAt": "Mon, 14 Dec 2026 12:43:00 Z",
+      "image": "https://images-prod.anothermag.com/1350/143-0-1350-900/azure/another-prod/480/0/480461.jpg",
+      "tag": "editorial"
+    },
+    {
+      "id": "aHR0cHM6Ly9pLWQu",
+      "title": "EsDeeKid’s Hometown Show, Straight-Up!",
+      "description": "The Liverpool rapper concluded his 48-date Council House Rat tour with two back-to-back warehouse shows. His loyal local fans showed up.",
+      "link": "https://i-d.co/article/esdeekid-fans-style-liverpool-straight-up/",
+      "source": "i-D",
+      "publishedAt": "Mon, 14 Dec 2026 11:56:21 +0000",
+      "image": "https://media.i-d.co/wp-content/uploads/2026/12/New-Project-1.png",
+      "tag": "editorial"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The dinner shirt: A guide for black tie",
+      "description": "Last week's guide to black tie went down very well, so we asked Mickael to follow up with something specifically on shirts, particularly as it's an area rarely covered in detail. Any questions and arguments, as ever, in the comments please. ... > Read more",
+      "link": "https://www.permanentstyle.com/2026/12/the-dinner-shirt-a-guide-for-black-tie.html",
+      "source": "Permanent Style",
+      "publishedAt": "Mon, 14 Dec 2026 09:00:31 +0000",
+      "image": "https://www.permanentstyle.com/wp-content/uploads/2022/02/perfect-bow-tie-shape-150x150.jpg",
       "tag": null
     },
     {
@@ -152,84 +332,34 @@
       "tag": null
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "43 Gifts for Wives Who Hope You've Been Listening",
-      "description": "Remember that thing she mentioned three months ago? Neither do we.",
-      "link": "https://www.gq.com/story/gifts-for-wives",
-      "source": "GQ",
-      "publishedAt": "Fri, 11 Dec 2026 22:19:20 +0000",
-      "image": "https://media.gq.com/photos/6ae39230211cc6b29241edd5/master/pass/giftguide%20wives%205.png",
-      "tag": null
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "These TikTok-Approved Gifts for Teens Will Get You Instant Cred - Glamour",
+      "description": "These TikTok-Approved Gifts for Teens Will Get You Instant Cred  Glamour",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hT2g4T2FxT1doLWtRdFI4MkNnVWt5QTdUaU9LdjZ4Q25Yb1lqM19KTjBXZXhscE85dy1ERnRWNWttZDVnVzVnYXpJaWY1YjJXSGlNUjJ3WUs5ZkhNTXRqU08tMTZIclk?oc=5",
+      "source": "Small Brand Buzz",
+      "publishedAt": "Fri, 11 Dec 2026 20:48:07 GMT",
+      "image": null,
+      "tag": "emerging"
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Best Shampoo for Men 2026: 18 Hair-Saving Salves",
-      "description": "Dandruff-busting, volume-adding, bad-hair-day-solving formulas for your specific needs.",
-      "link": "https://www.gq.com/story/best-shampoo-for-men-for-every-type-of-hair",
-      "source": "GQ",
-      "publishedAt": "Fri, 11 Dec 2026 22:00:22 +0000",
-      "image": "https://media.gq.com/photos/6b1c634514692422e273a9fe/master/pass/shampoo-lede-art.png",
-      "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "The Room That Virgil Built",
-      "description": "Of all his talents, Virgil Abloh’s greatest skill might have been at fostering community. A new exhibition of the late designer’s work in New York seeks to emulate the spaces he created for connection.",
-      "link": "https://www.gq.com/story/virgil-abloh-the-codes-nyc-12-11-2026",
-      "source": "GQ",
-      "publishedAt": "Fri, 11 Dec 2026 20:57:49 +0000",
-      "image": "https://media.gq.com/photos/6b1c5f781774ecfeb3a038b3/master/pass/LLC_VAA-spatial_0069.jpg",
-      "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "The Best Stocking Stuffers, According to GQ Editors",
-      "description": "Japanese hosiery, Parisian silk ties, and a very tiny tote bag. Help yourself.",
-      "link": "https://www.gq.com/gallery/best-stocking-stuffers-for-men",
-      "source": "GQ",
-      "publishedAt": "Fri, 11 Dec 2026 20:41:06 +0000",
-      "image": "https://media.gq.com/photos/6ae90f40fed9cec2ebb07a51/master/pass/stocking-stuffers-2026.jpg",
-      "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Swarovski’s Kristallwelten is Winter Wonderland for modern art nerds",
-      "description": "Hidden away in the Austrian Alps, in a tiny town called Wattens, just eight miles east of Innsbruck, sits Swarovski Kristallwelten. Meaning ‘crystal world’ in German, the attraction brings together an art museum, amusements and lush green spaces in celebration of the iconic cryst",
-      "link": "https://www.dazeddigital.com/fashion/article/71523/1/swarovski-kristallwelten-joana-vasconcelos-dreamscape-chamber-of-wonder?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=swarovski-s-kristallwelten-is-winter-wonderland-for-modern-art-nerds",
-      "source": "Dazed",
-      "publishedAt": "2026-12-11T17:48:00.000Z",
-      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461455.jpg",
+      "id": "aHR0cHM6Ly9pLWQu",
+      "title": "Can Fashion Make You Smarter?",
+      "description": "Jonathan Anderson’s triumphant Dior show at Dublin’s Trinity College was a resounding “open the schools” moment for fashion. It was also gorgeous.",
+      "link": "https://i-d.co/article/can-fashion-make-you-smarter/",
+      "source": "i-D",
+      "publishedAt": "Fri, 11 Dec 2026 17:20:52 +0000",
+      "image": "https://media.i-d.co/wp-content/uploads/2026/12/dior-social.jpeg",
       "tag": "editorial"
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Lucy Bronze, Keira Walsh and Alexia Putellas discuss their big rivalry",
-      "description": "When the players of Chelsea FC Women and London City Lionesses walk out onto the pitch on Saturday, they’ll be doing so knowing that they are at the beginning of a new chapter in their clubs’ relationship. It’s not a historic rivalry – it doesn’t have the deep roots or years of p",
-      "link": "https://www.dazeddigital.com/life-culture/article/71513/1/lucy-bronze-keira-walsh-and-alexia-putellas-go-head-to-head-football?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=lucy-bronze-keira-walsh-and-alexia-putellas-discuss-their-big-rivalry",
-      "source": "Dazed",
-      "publishedAt": "2026-12-11T17:34:00.000Z",
-      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461444.jpg",
-      "tag": "editorial"
-    },
-    {
-      "id": "aHR0cHM6Ly9oeXBl",
-      "title": "Lily McMenamy Embraces Her Many Selves in Miista's AW26 Campaign",
-      "description": "Why settle for one personal style when you can have seven? Miista taps model, actor and theater-maker Lily McMenamy for its latest campaign to explore the many identities we move between, and how each one influences the way we get dressed.Titled The Seven Sides of Lily, the fashi",
-      "link": "https://hypebae.com/2026/12/miista-lily-mcmenamy-campaign-film-shoes-footwear-boots-where-to-buy",
-      "source": "Hypebae",
-      "publishedAt": "Fri, 11 Dec 2026 16:55:09 +0000",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2026%2F12%2F11%2FSingle-Image-1092.jpg?w=800&cbr=1&q=90&fit=max",
-      "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Clocking in after hours: Inside New Inc’s holiday party",
-      "description": "In America, the weeks between Thanksgiving and Christmas are some of the most delirious, exhausting and, above all, social of the entire year. I’d argue that’s at least partially due to the office holiday party, the type of annual event that, despite its corporate connotations, i",
-      "link": "https://www.dazeddigital.com/event/article/71522/1/clocking-in-after-hours-inside-new-inc-s-holiday-party?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=clocking-in-after-hours-inside-new-inc-s-holiday-party",
-      "source": "Dazed",
-      "publishedAt": "2026-12-11T16:07:57.000Z",
-      "image": "https://images-prod.dazeddigital.com/786/azure/dazed-prod/1460/1/1461451.jpg",
-      "tag": "editorial"
+      "id": "aHR0cHM6Ly9pLWQu",
+      "title": "Karlie Kloss Celebrates Michiel Steur at The Chelsea Counter",
+      "description": "Sometimes the best way to begin a new chapter with a new CEO is around a dinner table.",
+      "link": "https://i-d.co/article/chelsea-counter-event-recap/",
+      "source": "i-D",
+      "publishedAt": "Fri, 11 Dec 2026 16:47:41 +0000",
+      "image": "https://media.i-d.co/wp-content/uploads/2026/12/Simao-Nogueira-%40simaonogueira__0S0A1769-scaled.jpg",
+      "tag": "industry"
     },
     {
       "id": "LzIwMjYvMTIvMTEv",
@@ -239,26 +369,6 @@
       "source": "Wonderland",
       "publishedAt": "Fri, 11 Dec 2026 15:45:35 +0000",
       "image": null,
-      "tag": "editorial"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "AnOther Loves: A Watch With a Past",
-      "description": "Cartier’s Tortue has a long history, including a scandalous royal Christmas exchange in 1922",
-      "link": "https://www.anothermag.com/fashion-beauty/17683/another-loves-cartier-tortue-audrey-pleydell-bouverie-christmas-gift",
-      "source": "AnOther",
-      "publishedAt": "Fri, 11 Dec 2026 12:12:01 Z",
-      "image": "https://images-prod.anothermag.com/808/94-400-808-538/azure/another-prod/480/0/480840.jpg",
-      "tag": "editorial"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Five Films to Watch from the Czech New Wave",
-      "description": "As Vera Chytnilova’s surreal cult classic Daisies turns 60, we explore five other films from a golden age in Czechoslovak cinema",
-      "link": "https://www.anothermag.com/design-living/17677/czech-new-wave-films-movies-what-to-watch-guide",
-      "source": "AnOther",
-      "publishedAt": "Fri, 11 Dec 2026 10:00:00 Z",
-      "image": "https://images-prod.anothermag.com/1350/0-0-1350-900/azure/another-prod/480/0/480801.jpg",
       "tag": "editorial"
     },
     {
@@ -272,54 +382,44 @@
       "tag": "editorial"
     },
     {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Don't Wait Until 2027—7 Trends I Suggest You Start Wearing Now - Who What Wear",
-      "description": "Don't Wait Until 2027—7 Trends I Suggest You Start Wearing Now  Who What Wear",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQRGd4Q21GTW0tMGlvcGkwRlpGYXAwcVMxQ293NkJYZXl6SHZWeXRCbWpYUFVBSFNvQUxMWWVHUmxMck1EcDEyXzhhb0hvTWpBNVNkS1NnNUF5NDZpSndWVjJqTjNQWEJrcFdzNDFybnEteV9L?oc=5",
-      "source": "Trend Forecast",
-      "publishedAt": "Fri, 11 Dec 2026 07:24:45 GMT",
-      "image": null,
-      "tag": "trend forecast"
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Introducing: The checked cashmere scarf",
+      "description": "The last one of the year... this collaboration with Campbell’s up in the Highlands has been delayed for a while, but then, it’s also got here just in time for Christmas, so maybe it’s not so bad.  We’ve done great cashmere scarves with Begg ... > Read more",
+      "link": "https://www.permanentstyle.com/2026/12/introducing-the-checked-cashmere-scarf.html",
+      "source": "Permanent Style",
+      "publishedAt": "Fri, 11 Dec 2026 09:00:27 +0000",
+      "image": "https://www.permanentstyle.com/wp-content/uploads/2026/12/DSC8801-copy-150x150.jpg",
+      "tag": "collab"
     },
     {
-      "id": "LzIwMjYvMTIvMTAv",
-      "title": "Ranking Zendaya’s Dune press tour outfits",
-      "description": "As Denis Villeneuve’s Dune press tour comes to an end, Wonderland takes a look back at some of Zendaya’s highlight looks. Just like that, last night’s London premiere for Dune: Part Three, the final instalment of the Denis Villeneuve trilogy, marked the end of one of the most daz",
-      "link": "/2026/12/10/zendaya-dune-press-tour/",
-      "source": "Wonderland",
-      "publishedAt": "Thu, 10 Dec 2026 16:20:29 +0000",
-      "image": null,
-      "tag": "editorial"
+      "id": "aHR0cHM6Ly9zdHls",
+      "title": "7 reasons employers can’t stand Gen Z, and honestly, Boomers have a point",
+      "description": "Every generation of bosses has complained about the kids. Boomers got called lazy by their parents, Gen X got called slackers, and millennials spent a decade being blamed for killing everything from napkins to golf. So it’s...\nThe post 7 reasons employers can’t stand Gen Z, and h",
+      "link": "https://stylegirlfriend.com/7-reasons-employers-cant-stand-gen-z-and-honestly-boomers-have-a-point/",
+      "source": "Style Girlfriend",
+      "publishedAt": "Thu, 10 Dec 2026 16:16:00 +0000",
+      "image": "https://stylegirlfriend.com/wp-content/uploads/2026/12/7-reasons-employers-cant-stand-Gen-Z-and-honestly-Boomers-have-a-point-t.jpg",
+      "tag": null
     },
     {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Pinterest's 2027 Trend Report Includes Lots Of Feathers, Pixie Dust & Going-Out Tops - The Zoe Report",
-      "description": "Pinterest's 2027 Trend Report Includes Lots Of Feathers, Pixie Dust & Going-Out Tops  The Zoe Report",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRVnlnbzNLT0ZNdWJEMnFaSDloNUoxOVhyZXM1dEtkRFFTSXBuWTllMU5NUUNKVm9SYVp4elc4T2pXeWF1bXRrQzdCUzBJNmQ2Mk9XUkFITEhxanhrU2k2N1ZFRDJRcTlQRTdEbmJVZVRaUGthekIzbg?oc=5",
-      "source": "Trend Forecast",
-      "publishedAt": "Thu, 10 Dec 2026 16:13:40 GMT",
-      "image": null,
-      "tag": "trend forecast"
+      "id": "aHR0cHM6Ly9zdHls",
+      "title": "12 signs the quiet person in the room is the smartest one there",
+      "description": "In most meetings, the person doing the most talking gets treated like the smartest one there. Usually it’s the guy who answers every question first, has an opinion on every slide and fills every silence. Talking a...\nThe post 12 signs the quiet person in the room is the smartest ",
+      "link": "https://stylegirlfriend.com/12-signs-the-quiet-person-in-the-room-is-the-smartest-one-there/",
+      "source": "Style Girlfriend",
+      "publishedAt": "Thu, 10 Dec 2026 14:04:00 +0000",
+      "image": "https://stylegirlfriend.com/wp-content/uploads/2026/12/12-signs-the-quiet-person-in-the-room-is-the-smartest-one-there-t.jpg",
+      "tag": null
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
-      "title": "Masahisa Fukase’s Lyrical Portrait of the Life of His Father",
-      "description": "A reissue of the Japanese photographer’s 1991 book is a poignant depiction of a son’s relationship with his father and the power of generational echoes",
-      "link": "https://www.anothermag.com/art-photography/17685/masahisa-fukase-memories-of-father-mack-reissue-1991",
-      "source": "AnOther",
-      "publishedAt": "Thu, 10 Dec 2026 11:00:00 Z",
-      "image": "https://images-prod.anothermag.com/1570/0-0-1570-1047/azure/another-prod/480/0/480870.jpg",
-      "tag": "editorial"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "The Enduring Appeal of Helmut Newton",
-      "description": "Fifty years ago, Helmut Newton’s first book Femmes Secrètes was published. Today, to mark the anniversary of the original 1976 edition, Taschen has reissued the landmark title",
-      "link": "https://www.anothermag.com/art-photography/17684/helmut-newton-femmes-secretes-1976-taschen-legacy",
-      "source": "AnOther",
-      "publishedAt": "Wed, 09 Dec 2026 16:55:00 Z",
-      "image": "https://images-prod.anothermag.com/1374/0-820-1374-916/azure/another-prod/480/0/480860.jpg",
-      "tag": "editorial"
+      "title": "What makes a quality belt?",
+      "description": "We've written about quality in quite a few categories over the years, but never belts. Given how much more popular they are now, I thought it was worth a series of pieces – we've done a basic one on styles, but it will be good to add quality... > Read more",
+      "link": "https://www.permanentstyle.com/2026/12/what-makes-a-quality-belt.html",
+      "source": "Permanent Style",
+      "publishedAt": "Wed, 09 Dec 2026 09:00:39 +0000",
+      "image": "https://www.permanentstyle.com/wp-content/uploads/2022/04/black-alligator-belt-mens-150x150.jpg",
+      "tag": null
     },
     {
       "id": "aHR0cHM6Ly9wdXR0",
@@ -332,32 +432,12 @@
       "tag": null
     },
     {
-      "id": "aHR0cHM6Ly9wdXR0",
-      "title": "Buckles And Clips And Pop-Up Shopping!",
-      "description": "(Another reminder to use code STUFFINGPTO this week for free shipping up to $15 at checkout) Hey everyone, it’s your...\nThe post Buckles And Clips And Pop-Up Shopping! appeared first on Put This On.",
-      "link": "https://putthison.com/buckles-and-clips-and-pop-up-shopping/",
-      "source": "Put This On",
-      "publishedAt": "Mon, 07 Dec 2026 22:32:54 +0000",
-      "image": "https://putthison.com/wp-content/uploads/2026/12/20261207_124818-768x1024.jpg",
-      "tag": null
-    },
-    {
       "id": "aHR0cHM6Ly9uZXdz",
       "title": "Jane Austen Dressing Will Be The Next Breakout Bridal Trend — Here's How To Wear It For 2027 - ELLE",
       "description": "Jane Austen Dressing Will Be The Next Breakout Bridal Trend — Here's How To Wear It For 2027  ELLE",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRVA0RkpFdklEeTRTQThwb3RsU0dtX1JHS21nWUgxY2ZNVTdnVWM3SnZ3dklrMW5JRGV0UVBwRmJ5MUVvVDRvQ0xaNnMtS3RseHFDS1BrZFdqZnNabURIQ2FmMlI3U0JOQlZmMVFUdnBxYUN6bGlJbG1yYkl2MTBXN290Vlg1MFIwNjlOY0l0OA?oc=5",
       "source": "Trending Piece",
       "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "image": null,
-      "tag": "trend forecast"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "State of Fashion 2027: Designing the next wave of growth - McKinsey & Company",
-      "description": "State of Fashion 2027: Designing the next wave of growth  McKinsey & Company",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5",
-      "source": "Next Trend",
-      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
       "image": null,
       "tag": "trend forecast"
     },
@@ -392,34 +472,24 @@
       "tag": "emerging"
     },
     {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "26 Winter Fashion Trends to Try, From New Staples to Retro '90s Styles - Teen Vogue",
-      "description": "26 Winter Fashion Trends to Try, From New Staples to Retro '90s Styles  Teen Vogue",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KZjRhRnlHZVJ6REd3MjkxSXQxRnMtRXRHd1dFWUxwdWlJZWdfQUh3LVhIZXRpMjFnQ2NhVFlfSDQtMkJyaTFWQ3QxQmxqd2g0LXE2OHVSV2lWa1dKUFNDdGlHNzU?oc=5",
-      "source": "Next Trend",
-      "publishedAt": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "image": null,
-      "tag": "trend forecast"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Nike and Our Legacy Team on New Running Line - The Business of Fashion",
-      "description": "Nike and Our Legacy Team on New Running Line  The Business of Fashion",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQblpodE9TckxscDd0TkFNeEFmaDFMdkVReTZ5NDVaR3ZsZE45dU40bkFwMWI0ZjdHV0xib3hRdkl1dDdYalJ6WHhaM2swZXp4MmtTWXlzZE9tRXdzcHZfeHJsa0R4ZTdiREFFSkR2ZWdCVFBlWXZPMXFMc2hCMkR6TUxB?oc=5",
-      "source": "New Fashion Collabs",
-      "publishedAt": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "image": null,
+      "id": "aHR0cHM6Ly9zdHls",
+      "title": "Guys, It’s Time to Try the “Everything Shower”",
+      "description": "A TikTok trend you should actually try\nThe post Guys, It’s Time to Try the “Everything Shower” appeared first on Style Girlfriend.",
+      "link": "https://stylegirlfriend.com/tiktok-everything-shower-trend/",
+      "source": "Style Girlfriend",
+      "publishedAt": "Fri, 20 Nov 2026 13:05:00 +0000",
+      "image": "https://stylegirlfriend.com/wp-content/uploads/2023/03/the-everything-shower.png",
       "tag": null
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Kai Cenat's Vivet Clothing Brand, Everything We Know - Complex",
-      "description": "Kai Cenat's Vivet Clothing Brand, Everything We Know  Complex",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVWZ0N1BHYTZ1UVNIZU1JaEZUUkRLVzRXRmpHejRFN1JQdS1COVhkdFhNc2RTUG5SQ0J1WlBGU0RlTmZSVExTVE1nMUJzR19MbTVLN19qRWFYMjctZjBlNTRDWUJVM0hsMEJQcHZza2hUUFRIY0RTVFlfcDdlazlyMTBHZG0yUk1EcHNLWUpRVWlHQk14YmtBQ2d5aw?oc=5",
-      "source": "Emerging Brands",
-      "publishedAt": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "title": "The Forecast: This Is What Fashion Will Look Like in 2027 - Who What Wear",
+      "description": "The Forecast: This Is What Fashion Will Look Like in 2027  Who What Wear",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpNk81bzN4VmVuVEZEOTk1MU5XZTFrMUFiLWpEWGJ5a0g1V1FmbmdIOG9FYkt4dHR4dXZmOUkwX3FpVXpBMkdMYW5rUlBPVEExNEo1UnRFdS1vWENyNmlOWVRuR0VGQ3dxSTdtb2gyNXNsSkVV?oc=5",
+      "source": "Trend Forecast",
+      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
       "image": null,
-      "tag": "emerging"
+      "tag": "trend forecast"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
@@ -430,138 +500,98 @@
       "publishedAt": "Wed, 09 Sep 2026 07:00:00 GMT",
       "image": null,
       "tag": "emerging"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Your ultimate New York Fashion Week cheat sheet - Wallpaper*",
-      "description": "Your ultimate New York Fashion Week cheat sheet  Wallpaper*",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONEdwdS1mdTNWOVNWdGNiVmF1Rzk3NHBWVlM5NVFJZkpYUWJkbUdRSXJzakh4dmlaNGNjUzZBUVNHUnlIbG9kQzVnUVIyWTA4Y0NqRGJMa24tb2R5cHBfZzR6RmpUdEVIcXJ1LXdMdURKTklSRjVqQkFuYzVkX3Y1RDdiSkhQUEdHWGttTnlsNVdMTXBXNWpv?oc=5",
-      "source": "Rising Designers",
-      "publishedAt": "Tue, 08 Sep 2026 07:00:00 GMT",
-      "image": null,
-      "tag": "emerging"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "What Does It Take to Make It as an Independent Fashion Designer in 2026? We Asked 3 of Them. - Cultured Mag",
-      "description": "What Does It Take to Make It as an Independent Fashion Designer in 2026? We Asked 3 of Them.  Cultured Mag",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSV90N21FQXZZN2JUSDBabFhzcVFzaUdKV011R0ljaHdPNTVoVER1UGlRcEZZNlZIdG1qZUc1RW9EaFR1R0xpa205cUpRZ2NnaXl2RXNsTm5XMmUxY2l6SHpmUFFsbUNRZzZ2cTBucU9tU01oc1lEZTlXSGRlTUFXMG5JbFQ4UFhHQVRPRA?oc=5",
-      "source": "Independent Designers",
-      "publishedAt": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "image": null,
-      "tag": "emerging"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "France targets Shein and Temu with new fast fashion levy - France 24",
-      "description": "France targets Shein and Temu with new fast fashion levy  France 24",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkFCSFdUd29OckJFczNEcDItdkdjR2ZxYk5CS0hQQlZYdXpfZ1UwazFpUWI5ejVuLWlNSHViTE5odnYxeWNkM2pSRVRENTJfRF9KZXBJeEpQUGxLVVpYWEZpbXFGVTRZOGJWbUNXY3RNYTkzUGc4S2Z3Ui1JaFpKTzFwQXZ5cjViWjRGOU41dC02UzZjWnhQQ3d6bWpuaFdwdmc?oc=5",
-      "source": "Emerging Brands",
-      "publishedAt": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "image": null,
-      "tag": "emerging"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "12 Best Teen Clothing Brands, According to Teens Themselves - Teen Vogue",
-      "description": "12 Best Teen Clothing Brands, According to Teens Themselves  Teen Vogue",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVJuU1g4RjNQMGJEZVZmcGNkcWRUOVZrSThORUJVWDRDNTJfSWVpdnUxUzZPR0cyc0thMFdiVXYtOF9COXNIUmd3dkJJNDVtZ1BGS2NtWDVhNV9YaGRBVHNGV0VzNWtFd3VzM2dEQzgxRUxaZnBFeWJ3VEoyYVpRSmNXc3dhUGp1bDV5bUtTbzc?oc=5",
-      "source": "Small Brand Buzz",
-      "publishedAt": "Tue, 25 Aug 2026 07:00:00 GMT",
-      "image": null,
-      "tag": "emerging"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Independent Fashion Designers and Brands in L.A. To Watch - LAmag",
-      "description": "Independent Fashion Designers and Brands in L.A. To Watch  LAmag",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSktYX0xDSGlYT1lKT0dPRk9YVWdoSVpUbXhxeUNLd3hLdjZid0RWTkRfdGUtVzN5bVdfZ25obUhlNWZZMmFsTmpQZHZfSUY3cjNMenFxSE1tdUZVbTdFQkxVblBQelprZjc4THhuc0x4aE9GYWs5X0JrUklQU0E2ckhQb1ZjVFR4Mmdj?oc=5",
-      "source": "Independent Designers",
-      "publishedAt": "Thu, 13 Aug 2026 07:00:00 GMT",
-      "image": null,
-      "tag": "emerging"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "The 20 most advanced streetwear brands on the planet - British GQ",
-      "description": "The 20 most advanced streetwear brands on the planet  British GQ",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83Mlg4ZnBNTGp1aER4dk14b2IwWkdjdFc4V3pYYms1WjdVMS1KNHZwRHFMeTZFZFRiSG9wbVhseUNvbkpEV3E0b3ZmeTRYUzNVS3pVV3JMWGVlODY3VnU0MndqWGRQQ3gydW1KblBHTGYxNEk2cUM0?oc=5",
-      "source": "Underground Streetwear",
-      "publishedAt": "Mon, 27 Jul 2026 07:00:00 GMT",
-      "image": null,
-      "tag": "emerging"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Six Rising Fashion Designers Who Have Our Attention - The New York Times",
-      "description": "Six Rising Fashion Designers Who Have Our Attention  The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnIzc1RBd2JGX2hzY1lmUGpKTVAyLUhJSHh0eVZxdlFLQi1tVDk4MHpiNG1xRWhhSWNNamlhTVJCSzVwS3NBUlBLMFU5U1c4TW9VZ3hFRnFrV0RTU2JCMzNOeXpSLVQteGhpYWY4emtvZGgwQk96YUNyU01iT0cyWDZVaU8tNnlyVDRnVHZTMA?oc=5",
-      "source": "Rising Designers",
-      "publishedAt": "Wed, 25 Feb 2026 08:00:00 GMT",
-      "image": null,
-      "tag": "emerging"
     }
   ],
   "drops": [
     {
       "id": "aHR0cHM6Ly9oeXBl",
-      "title": "Capcom Announces ‘Resident Evil Requiem’ Prequel DLC “Echoes of Spencer”",
-      "description": "Summary\nCapcom unveiled Resident Evil Requiem's \"Echoes of Spencer\" prequel story DLC.The story explores Spencer's legacy and revives Chris Redfield's Hound Wolf Squad.The expansion launches March 19, 2027, alongside an Anniversary Edition\nCapcom took the stage at The Game Awards",
-      "link": "https://hypebeast.com/2026/12/capcom-resident-evil-requiem-echoes-of-spencer-game-dlc-release-info",
-      "source": "Hypebeast",
-      "publishedAt": "Mon, 14 Dec 2026 05:29:12 +0000",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fcapcom-resident-evil-requiem-echoes-of-spencer-game-dlc-release-info.jpg?w=800&cbr=1&q=90&fit=max",
-      "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly9oeXBl",
-      "title": "'Forza Horizon 6' Heads to Okinawa in New 'Racers Paradise' Expansion",
-      "description": "Summary\nPlayground Games unveils the Forza Horizon 6: Racers Paradise Okinawa expansion.Featuring Sung Kang, four racing scenes, and 10 new cars.Launching January 21, 2027, it arrives alongside a free customizable underglow update.\nPlayground Games is officially expanding Forza H",
-      "link": "https://hypebeast.com/2026/12/forza-horizon-6-racers-paradise-expansion-release-info",
-      "source": "Hypebeast",
-      "publishedAt": "Mon, 14 Dec 2026 04:19:26 +0000",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F13%2Fforza-horizon-6-racers-paradise-expansion-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-      "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly9mdWNr",
-      "title": "Meet Jonah Almost, one of NYC’s most popular club kids",
-      "description": "Meet Jonah Almost, one of NYC's most popular club kids, as he talks nightlife, his debut in Club Kid, American Horror Story, music, and more.\nThe post Meet Jonah Almost, one of NYC’s most popular club kids appeared first on Fucking Young!.",
-      "link": "https://fuckingyoung.es/meet-jonah-almost-one-of-nycs-most-popular-club-kids/",
-      "source": "Fucking Young",
-      "publishedAt": "Mon, 14 Dec 2026 02:08:31 +0000",
-      "image": "https://fuckingyoung.es/wp-content/uploads/2026/12/261201351829040031.jpg",
-      "tag": "editorial"
-    },
-    {
-      "id": "aHR0cHM6Ly9mdWNr",
-      "title": "Tony Ward Stars in Casablanca’s Cinematic Miami Story for Resort 2027",
-      "description": "Casablanca heads to Miami for Resort 2027, with a campaign shot by Bryce Anderson and starring Tony Ward as a fictional film's leading man.\nThe post Tony Ward Stars in Casablanca’s Cinematic Miami Story for Resort 2027 appeared first on Fucking Young!.",
-      "link": "https://fuckingyoung.es/tony-ward-stars-in-casablancas-cinematic-miami-story-for-resort-2027/",
-      "source": "Fucking Young",
-      "publishedAt": "Sun, 13 Dec 2026 23:02:12 +0000",
-      "image": "https://fuckingyoung.es/wp-content/uploads/2026/12/Scarface.jpg",
-      "tag": "editorial"
+      "title": "Nan Goldin Is Turning UK Billboards Into a Nationwide Street Gallery",
+      "description": "Art is heading out of the gallery and onto the streets, with photographer Nan Goldin taking over billboard spaces across the UK for an ambitious new public art project. In collaboration with BUILDHOLLYWOOD and John Marchant Gallery, and in association with Gagosian and the Haywar",
+      "link": "https://hypebae.com/2026/12/nan-goldin-billboards-free-street-exhibition-hayward-gagosian-dates",
+      "source": "Hypebae",
+      "publishedAt": "Tue, 15 Dec 2026 10:38:28 +0000",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2026%2F12%2F15%2FSingle-Image-1130.jpg?w=800&cbr=1&q=90&fit=max",
+      "tag": "collab"
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
-      "title": "New Balance’s Gorgeous Green Dad Shoe Went Full Mutant Ninja Turtle",
-      "description": "New Balance debuts a 992 \"Sport Green\" dad shoe, which looks like it belongs in the \"Teenage Mutant Ninja Turtles\" universe.",
-      "link": "https://www.highsnobiety.com/p/new-balance-992-sport-green/",
-      "source": "Highsnobiety",
-      "publishedAt": "Sun, 13 Dec 2026 21:17:44 GMT",
-      "image": "https://www.highsnobiety.com/static-assets/dato/1797178794-new-balance-992-sport-green-0.jpg",
-      "tag": null
+      "title": "Réservation, the Perfume Brand Bottling the Spirit of California",
+      "description": "From jasmine-filled gardens to salty sea air, Palm Angels founder Francesco Ragazzi transports us to an imaginary Californian hotel with his new collection of fragrances",
+      "link": "https://www.anothermag.com/fashion-beauty/17686/rservation-fragrance-perfume-brand-bottling-spirit-california-hotel",
+      "source": "AnOther",
+      "publishedAt": "Tue, 15 Dec 2026 10:00:00 Z",
+      "image": "https://images-prod.anothermag.com/1919/0-161-1919-1279/azure/another-prod/480/0/480880.jpeg",
+      "tag": "editorial"
     },
     {
       "id": "aHR0cHM6Ly9oeXBl",
-      "title": "Timberland and Denim Tears' Debut Collab Is a Love Letter to New York",
-      "description": "Two icons of streetwear culture are officially joining forces for the first time. Timberland and Tremaine Emory's Denim Tears have unveiled their Fall/Winter 2026 collaboration, a capsule rooted in Emory's upbringing in Queens where Timbs are an everyday staple.   \"For me, this b",
-      "link": "https://hypebae.com/2026/12/timberland-denim-tears-fw26-6-inch-boot-collaboration-campaign-where-to-buy",
+      "title": "Don Toliver’s 'Nitrous' Debuts at No. 1 on the Billboard 200 for His Second Chart-Topper of 2026",
+      "description": "Summary\nDon Toliver’s 'Nitrous' has debuted at No. 1 on the Billboard 200 with 207,000 equivalent album units, marking his second chart-topping album of 2026Driven by 134.74 million on-demand streams and 75,000 pure album sales across 40 physical variants, the LP outpaced his Feb",
+      "link": "https://hypebeast.com/2026/12/don-toliver-nitrous-debuts-no-1-billboard-200-his-second-chart-topper-2026",
+      "source": "Hypebeast",
+      "publishedAt": "Tue, 15 Dec 2026 09:37:24 +0000",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fdon-toliver-nitrous-debuts-no-1-billboard-200-his-second-chart-topper-2026-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "tag": "industry"
+    },
+    {
+      "id": "aHR0cHM6Ly9oeXBl",
+      "title": "Shinya Kozuka Turns TSUCHIYA KABAN Totes Into Hand-Painted Canvases",
+      "description": "Summary\nShinya Kozuka hand-paints each structured leather tote with thick, textured brushstrokes.Offered in black or brown, the bags feature green or blue accents.The collection drops December 19, priced from approx. $550 to $747 USD.\nJapanese label SHINYAKOZUKA is officially bac",
+      "link": "https://hypebeast.com/2026/12/shinyakozuka-tsuchiya-kaban-collab-release-info",
+      "source": "Hypebeast",
+      "publishedAt": "Tue, 15 Dec 2026 09:12:29 +0000",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fshinyakozuka-x-tsuchiya-kaban-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly9mdWNr",
+      "title": "LOST MY JULZ × ORTOLANA Introduce “BUTTON THEORY”",
+      "description": "LOST MY JULZ and ORTOLANA present “BUTTON THEORY”, a capsule collection exploring the button through clothing, jewellery and object design.\nThe post LOST MY JULZ × ORTOLANA Introduce “BUTTON THEORY” appeared first on Fucking Young!.",
+      "link": "https://fuckingyoung.es/lost-my-julz-x-ortolana-introduce-button-theory/",
+      "source": "Fucking Young",
+      "publishedAt": "Tue, 15 Dec 2026 01:08:52 +0000",
+      "image": "https://fuckingyoung.es/wp-content/uploads/2026/12/edit_raye_ortolana_lmj-01.jpg",
+      "tag": "editorial"
+    },
+    {
+      "id": "aHR0cHM6Ly9mdWNr",
+      "title": "Palace and Carhartt WIP Reunite for a FW26 Capsule Collection",
+      "description": "Palace Skateboards and Carhartt WIP reunite for a 10-piece FW26 capsule featuring workwear classics, skate-inspired details and co-branded designs.\nThe post Palace and Carhartt WIP Reunite for a FW26 Capsule Collection appeared first on Fucking Young!.",
+      "link": "https://fuckingyoung.es/palace-and-carhartt-wip-reunite-for-a-fw26-capsule-collection/",
+      "source": "Fucking Young",
+      "publishedAt": "Mon, 14 Dec 2026 23:03:29 +0000",
+      "image": "https://fuckingyoung.es/wp-content/uploads/2026/12/SS27_Palace-Carhartt-WIP_1.jpg",
+      "tag": "editorial"
+    },
+    {
+      "id": "aHR0cHM6Ly9oeXBl",
+      "title": "The Beauty Collaborations That Took Over Our Feeds in 2026",
+      "description": "Chances are your feed has been full of collaboration announcements all year, and for good reason. Beauty collaborations have officially taken over the year. While the idea of brands linking up is far from new, 2026 has brought us endless collaboration collections that both make p",
+      "link": "https://hypebae.com/2026/12/best-beauty-collaborations-2026-rare-beauty-beis-half-magic-euphoria",
       "source": "Hypebae",
-      "publishedAt": "Fri, 11 Dec 2026 17:59:39 +0000",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2026%2F12%2F11%2Ftimberland-denim-tears-fw26-6-inch-boot-collaboration-campaign-where-to-buy-ft.jpg?w=800&cbr=1&q=90&fit=max",
+      "publishedAt": "Mon, 14 Dec 2026 19:20:43 +0000",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2026%2F12%2F14%2Fbeautycollabs-fi.jpg?w=800&cbr=1&q=90&fit=max",
       "tag": "collab"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Gyaru Hello Kitty Officially Returns for New Y2K Fashion Collab Collection - Essential Japan",
+      "description": "Gyaru Hello Kitty Officially Returns for New Y2K Fashion Collab Collection  Essential Japan",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWnlTeTZzMVRRY2hjcmp1VFh2bUhBMUwtTEtPZ0RKVUxOMmhHUGd0V3pUVTBoTDJicUZLWTBjeFpjdEN6YS01TUxtcHFnY2VLd1JSYm0zSU9rUE1DN3htZjlqR1p2WDlrSVNvZXhuRHN2dC1MRXhWYmhJazIyOGNNanJZNWx5X2ZxNk1QU0NIUS04OC1oQTNKeFA2cTBvT2VxbUpWQjMxYmI2dXRx?oc=5",
+      "source": "New Fashion Collabs",
+      "publishedAt": "Fri, 11 Dec 2026 23:32:00 GMT",
+      "image": null,
+      "tag": "collab"
+    },
+    {
+      "id": "aHR0cHM6Ly9pLWQu",
+      "title": "The French Newcomers Carrying a Coming-of-Age Masterpiece",
+      "description": "Like ‘Kids’ and ‘The Virgin Suicides,’ Marine Atlan’s debut ‘La Gradiva’ captures a universal teenage malaise. Meet the three actors plucked from anonymity to lead it.",
+      "link": "https://i-d.co/article/la-gradiva-cast-interview/",
+      "source": "i-D",
+      "publishedAt": "Fri, 11 Dec 2026 17:46:23 +0000",
+      "image": "https://media.i-d.co/wp-content/uploads/2026/12/ID_8fin-scaled.jpeg",
+      "tag": "editorial"
     },
     {
       "id": "LzIwMjYvMTIvMTEv",
@@ -604,64 +634,44 @@
       "tag": null
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Ben-G’s Chocolate Nike AF1 Skate Shoes Are Just as Sweet Without the Logo",
-      "description": "Nike SB releases Ben-G's unbranded Air Force 1 Low \"Light Chocolate\" skate shoes. Spoiler: they still hit sans logo.",
-      "link": "https://www.highsnobiety.com/p/ben-g-nike-sb-air-force-1-light-chocolate/",
-      "source": "Highsnobiety",
-      "publishedAt": "Sun, 13 Dec 2026 21:03:48 GMT",
-      "image": "https://www.highsnobiety.com/static-assets/dato/1797177926-ben-g-nike-sb-air-force-1-light-chocolate-0.jpg",
-      "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly9zbmVh",
-      "title": "The Nike Vapormax Plus Beckons You To “Just Do It”",
-      "description": "re we officially at the end of the bi-annual updates to the Vapormax series? With those numbered editions on ice since the debut of the...\t\t\n© Sneaker News, 2026. |\nPermalink\nNo comment\ndel.icio.us\nThe post The Nike Vapormax Plus Beckons You To “Just Do It”\nSneaker News. \nThe pos",
-      "link": "https://sneakernews.com/2026/12/13/nike-vapormax-plus-just-do-it-ja5336-010/",
-      "source": "Sneaker News",
-      "publishedAt": "Sun, 13 Dec 2026 21:00:17 +0000",
-      "image": null,
-      "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly9zbmVh",
-      "title": "Nike Sends The Air Max Plus To Chapel Hill In “University Blue”",
-      "description": "Like many a late ’90s kid, the Nike Air Max Plus will be staring down its 30th birthday before we know it, originally released in...\t\t\n© Sneaker News, 2026. |\nPermalink\nNo comment\ndel.icio.us\nThe post Nike Sends The Air Max Plus To Chapel Hill In \"University Blue\"\nSneaker News. \n",
-      "link": "https://sneakernews.com/2026/12/13/nike-air-max-plus-white-black-university-blue-ja4591-100/",
-      "source": "Sneaker News",
-      "publishedAt": "Sun, 13 Dec 2026 19:00:38 +0000",
-      "image": null,
-      "tag": null
-    },
-    {
-      "id": "aHR0cHM6Ly9zbmVh",
-      "title": "Jordan 4 “Pink Thunder,” Tekken Air Max 1, And This Week’s Best Releases",
-      "description": "Whether you’re rounding out your 2026 pick-up lists or looking to secure a pair for someone special, there’s only so much time left to do...\t\t\n© Sneaker News, 2026. |\nPermalink\nNo comment\ndel.icio.us\nThe post Jordan 4 \"Pink Thunder,\" Tekken Air Max 1, And This Week's Best Release",
-      "link": "https://sneakernews.com/2026/12/13/sneaker-releases-december-13-december-19-2026/",
-      "source": "Sneaker News",
-      "publishedAt": "Sun, 13 Dec 2026 17:00:42 +0000",
-      "image": null,
-      "tag": null
-    },
-    {
       "id": "aHR0cHM6Ly9oeXBl",
-      "title": "The Celine x Reebok Freestyle Lo Is Back in New Colorways",
-      "description": "Luxury Parisian fashion and classic American sportswear meet once again in a winter sequel to one of our favorite partnerships. Celine and Reebok are back together, launching new colorways of their sneaker collaboration that debuted earlier this year.Described as \"Heritage 2 ways",
-      "link": "https://hypebae.com/2026/12/celine-reebok-freestyle-lo-sneaker-new-colorways-release-info-where-to-buy",
-      "source": "Hypebae",
-      "publishedAt": "Fri, 11 Dec 2026 21:33:36 +0000",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2026%2F12%2F11%2Fceline-reebok-freestyle-lo-sneaker-new-colorways-release-info-where-to-buy-ft.jpg?w=800&cbr=1&q=90&fit=max",
-      "tag": "collab"
+      "title": "Tyrese Haliburton Lights Up the Dark With the PUMA Hali 2 \"Night Vision\"",
+      "description": "Name: PUMA Hali 2 Night VisionColorway: Black/GreenSKU: TBCMSRP: $130 USDRelease Date: December 18Where to Buy: PUMA, Dick’s Sporting Goods, Champs, Foot LockerPUMA and Tyrese Haliburton are expanding the Hali 2 lineup with the \"Night Vision\" colorway. Continuing the storytelling",
+      "link": "https://hypebeast.com/2026/12/puma-x-tyrese-haliburton-puma-hali-2-collab-release-info",
+      "source": "Hypebeast",
+      "publishedAt": "Tue, 15 Dec 2026 10:52:30 +0000",
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fpuma-x-tyrese-haliburton-puma-hali-2-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "tag": null
     },
     {
-      "id": "aHR0cHM6Ly9oeXBl",
-      "title": "Kith and Nike's New Collab Is for the Entire Family",
-      "description": "Kith and Nike are back at it, reuniting for a Winter 2026 collection that's made with the entire family in mind. Blending classic sneaker silhouettes with cozy winter staples, the latest drop pairs reimagined Air Max 95 BBs and baby-sized Swoosh 1s with a comprehensive Kith Kids ",
-      "link": "https://hypebae.com/2026/12/kith-kids-nike-air-max-95-bb-sneakers-baby-shoes-collaboration-where-to-buy",
-      "source": "Hypebae",
-      "publishedAt": "Fri, 11 Dec 2026 19:22:49 +0000",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2026%2F12%2F11%2Fkith-kids-nike-air-max-95-bb-sneakers-baby-shoes-collaboration-where-to-buy-ft.jpg?w=800&cbr=1&q=90&fit=max",
-      "tag": "collab"
+      "id": "aHR0cHM6Ly9zbmVh",
+      "title": "The Nike Air Max 90 Cops A “Doctor Doom” Colorway",
+      "description": "Bape and adidas might be the ones dropping official “Doctor Doom” shoes, but with “Avengers: Doomsday” set to flood theaters around the world in a...\t\t\n© Sneaker News, 2026. |\nPermalink\nNo comment\ndel.icio.us\nThe post The Nike Air Max 90 Cops A \"Doctor Doom\" Colorway\nSneaker News",
+      "link": "https://sneakernews.com/2026/12/14/nike-air-max-90-doctor-doom-dm0029-027/",
+      "source": "Sneaker News",
+      "publishedAt": "Mon, 14 Dec 2026 23:00:08 +0000",
+      "image": null,
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly9zbmVh",
+      "title": "adidas Turns The Formotion F50 Into A Loafer",
+      "description": "Can we credibly call the “sneaker loafer” a trend any longer? As more and more brands line up to turn their staple shoes into formal...\t\t\n© Sneaker News, 2026. |\nPermalink\nNo comment\ndel.icio.us\nThe post adidas Turns The Formotion F50 Into A Loafer\nSneaker News. \nThe post adidas ",
+      "link": "https://sneakernews.com/2026/12/14/adidas-turns-the-formotion-f50-into-a-loafer/",
+      "source": "Sneaker News",
+      "publishedAt": "Mon, 14 Dec 2026 22:00:19 +0000",
+      "image": null,
+      "tag": null
+    },
+    {
+      "id": "aHR0cHM6Ly9zbmVh",
+      "title": "The Nike KD 6 “Christmas” Returns On December 26th",
+      "description": "Cue the Dr. Manhattan meme: it’s 2007 and we’re settling in to watch Kevin Durant play on Christmas… it’s 2013… it’s 2026. The ageless hooper...\t\t\n© Sneaker News, 2026. |\nPermalink\nNo comment\ndel.icio.us\nThe post The Nike KD 6 \"Christmas\" Returns On December 26th\nSneaker News. \nT",
+      "link": "https://sneakernews.com/2026/12/14/nike-kd-6-christmas-2026-iq0145-600/",
+      "source": "Sneaker News",
+      "publishedAt": "Mon, 14 Dec 2026 20:00:22 +0000",
+      "image": null,
+      "tag": null
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
